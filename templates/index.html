@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document Clustering</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Document Clustering (Hierarchical)</h1>
+        <form method="POST">
+            <textarea name="document" placeholder="Enter your document here..." required></textarea>
+            <button type="submit">Predict Cluster</button>
+        </form>
+
+        {% if cluster %}
+            <div class="result">
+                <h2>Input Document:</h2>
+                <p>{{ document }}</p>
+                <h2>Predicted Cluster:</h2>
+                <p>{{ cluster }}</p>
+            </div>
+        {% endif %}
+    </div>
+</body>
+</html>
